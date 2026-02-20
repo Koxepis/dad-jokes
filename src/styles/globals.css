@@ -1,0 +1,58 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --neo-bg: 255 248 225;
+  --neo-surface: 255 255 255;
+  --neo-text: 17 24 39;
+  --neo-muted: 55 65 81;
+  --neo-border: 0 0 0;
+  --neo-accent: 255 208 0;
+  --neo-accent-2: 0 200 255;
+  --neo-accent-text: 0 0 0;
+  --neo-shadow: 0 0 0;
+}
+
+.dark {
+  --neo-bg: 30 41 59;
+  --neo-surface: 31 41 55;
+  --neo-text: 248 250 252;
+  --neo-muted: 203 213 225;
+  --neo-border: 0 0 0;
+  --neo-accent: 0 214 255;
+  --neo-accent-2: 255 105 180;
+  --neo-accent-text: 0 0 0;
+  --neo-shadow: 0 0 0;
+}
+
+html {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: rgb(var(--neo-bg));
+  color: rgb(var(--neo-text));
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+@supports (font-variation-settings: normal) {
+  html {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
